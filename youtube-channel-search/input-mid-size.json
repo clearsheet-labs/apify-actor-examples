@@ -1,0 +1,9 @@
+{
+  "queries": [
+    "home cooking"
+  ],
+  "minSubscribers": 10000,
+  "maxSubscribers": 500000,
+  "maxChannelsPerQuery": 3,
+  "enrichChannelAbout": true
+}

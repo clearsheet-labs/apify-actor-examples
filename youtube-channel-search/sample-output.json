@@ -1,0 +1,76 @@
+[
+  {
+    "query": "personal finance",
+    "rank": 2,
+    "channelName": "Personal Finance with Leila - Debt Over It",
+    "channelUrl": "https://www.youtube.com/channel/UCMw07uiVxGULqePlrOZnx9A",
+    "subscriberCount": 70400,
+    "videoCount": 1290,
+    "viewCount": 17140055,
+    "country": "United States",
+    "joinedDate": "2019-12-04",
+    "publicEmails": []
+  },
+  {
+    "query": "personal finance",
+    "rank": 3,
+    "channelName": "RetireJapan – Personal Finance in Japan",
+    "channelUrl": "https://www.youtube.com/channel/UCE5GAhiEY_zW0o--wpCUccQ",
+    "subscriberCount": 15600,
+    "videoCount": 354,
+    "viewCount": 1249604,
+    "country": "Japan",
+    "joinedDate": "2016-08-17",
+    "publicEmails": []
+  },
+  {
+    "query": "personal finance",
+    "rank": 4,
+    "channelName": "Humphrey Yang",
+    "channelUrl": "https://www.youtube.com/channel/UCFBpVaKCC0ajGps1vf0AgBg",
+    "subscriberCount": 2110000,
+    "videoCount": 1191,
+    "viewCount": 607029905,
+    "country": "United States",
+    "joinedDate": "2010-12-02",
+    "publicEmails": []
+  },
+  {
+    "query": "home cooking",
+    "rank": 1,
+    "channelName": "HomeCookingShow",
+    "channelUrl": "https://www.youtube.com/channel/UCLu1jSLRGzVgOsViFic42Gg",
+    "subscriberCount": 3310000,
+    "videoCount": 3586,
+    "viewCount": 778490801,
+    "country": "India",
+    "joinedDate": "2013-06-11",
+    "publicEmails": []
+  },
+  {
+    "query": "home cooking",
+    "rank": 2,
+    "channelName": "집밥요리 Home Cooking",
+    "channelUrl": "https://www.youtube.com/channel/UCUAKaXyq2hVBCph1LOUtuqg",
+    "subscriberCount": 1380000,
+    "videoCount": 337,
+    "viewCount": 205846653,
+    "country": "South Korea",
+    "joinedDate": "2020-02-22",
+    "publicEmails": []
+  },
+  {
+    "query": "home cooking",
+    "rank": 3,
+    "channelName": "PATH Home Cooking Recipe",
+    "channelUrl": "https://www.youtube.com/channel/UCQASkt11eG7runlZylnxx8w",
+    "subscriberCount": 15800,
+    "videoCount": 88,
+    "viewCount": 532318,
+    "country": "Japan",
+    "joinedDate": "2020-05-04",
+    "publicEmails": [
+      "info@pathtokyo.jp"
+    ]
+  }
+]

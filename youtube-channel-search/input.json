@@ -1,0 +1,12 @@
+{
+  "queries": [
+    "home cooking",
+    "personal finance"
+  ],
+  "maxChannelsPerQuery": 3,
+  "enrichChannelAbout": true,
+  "language": "en",
+  "country": "US",
+  "deduplicateChannels": true,
+  "minSubscribers": 10000
+}
