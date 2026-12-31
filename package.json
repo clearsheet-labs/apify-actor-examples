@@ -1,0 +1,13 @@
+{
+  "name": "apify-actor-examples",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "dependencies": {
+    "apify-client": "^3.0.0"
+  }
+}
