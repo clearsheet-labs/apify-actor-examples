@@ -1,0 +1,13 @@
+{
+  "urls": [
+    "allbirds.com",
+    "stripe.com",
+    "mailerlite.com",
+    "linear.app",
+    "mozilla.org",
+    "buffer.com"
+  ],
+  "maxPagesPerSite": 3,
+  "includeDnsEmailCheck": true,
+  "includeTechStack": true
+}

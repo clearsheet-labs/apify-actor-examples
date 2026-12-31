@@ -1,0 +1,156 @@
+[
+  {
+    "domain": "allbirds.com",
+    "finalUrl": "https://www.allbirds.com/",
+    "status": "ok",
+    "companyName": "Allbirds",
+    "emails": [
+      "help@allbirds.com"
+    ],
+    "socialLinks": {
+      "twitter": [
+        "https://x.com/allbirds"
+      ],
+      "instagram": [
+        "https://instagram.com/allbirds"
+      ]
+    },
+    "technologies": [
+      "Cloudflare",
+      "Shopify",
+      "Google Tag Manager",
+      "OneTrust"
+    ],
+    "emailProvider": "Microsoft 365",
+    "pagesCrawled": 3
+  },
+  {
+    "domain": "stripe.com",
+    "finalUrl": "https://stripe.com/en-jp",
+    "status": "ok",
+    "companyName": "Stripe",
+    "emails": [
+      "sales@stripe.com"
+    ],
+    "socialLinks": {
+      "linkedin": [
+        "https://linkedin.com/company/stripe"
+      ],
+      "twitter": [
+        "https://x.com/stripe"
+      ],
+      "instagram": [
+        "https://instagram.com/stripehq"
+      ]
+    },
+    "technologies": [
+      "Nginx",
+      "Google Tag Manager"
+    ],
+    "emailProvider": "Google Workspace",
+    "pagesCrawled": 3
+  },
+  {
+    "domain": "mailerlite.com",
+    "finalUrl": "https://www.mailerlite.com/",
+    "status": "ok",
+    "companyName": "MailerLite",
+    "emails": [
+      "info@mailerlite.com"
+    ],
+    "socialLinks": {
+      "linkedin": [
+        "https://linkedin.com/company/mailerlite-international"
+      ],
+      "twitter": [
+        "https://x.com/MailerLite"
+      ],
+      "instagram": [
+        "https://instagram.com/mailerliteofficial"
+      ]
+    },
+    "technologies": [
+      "Cloudflare",
+      "Vue.js",
+      "Google Tag Manager",
+      "MailerLite",
+      "Alpine.js",
+      "PostHog",
+      "jsDelivr"
+    ],
+    "emailProvider": "Google Workspace",
+    "pagesCrawled": 3
+  },
+  {
+    "domain": "linear.app",
+    "finalUrl": "https://linear.app/",
+    "status": "ok",
+    "companyName": "Linear",
+    "emails": [
+      "hello@linear.app"
+    ],
+    "socialLinks": {
+      "twitter": [
+        "https://x.com/linear"
+      ]
+    },
+    "technologies": [
+      "Cloudflare",
+      "Next.js"
+    ],
+    "emailProvider": "Google Workspace",
+    "pagesCrawled": 3
+  },
+  {
+    "domain": "mozilla.org",
+    "finalUrl": "https://www.mozilla.org/en-US/",
+    "status": "ok",
+    "companyName": "Mozilla",
+    "emails": [
+      "trademark-permissions@mozilla.com",
+      "mozspaces@mozilla.com"
+    ],
+    "socialLinks": {
+      "linkedin": [
+        "https://linkedin.com/company/mozilla-corporation"
+      ],
+      "instagram": [
+        "https://instagram.com/mozilla"
+      ]
+    },
+    "technologies": [
+      "Google Tag Manager"
+    ],
+    "emailProvider": "Google Workspace",
+    "pagesCrawled": 3
+  },
+  {
+    "domain": "buffer.com",
+    "finalUrl": "https://buffer.com/",
+    "status": "ok",
+    "companyName": "Buffer",
+    "emails": [
+      "press@buffer.com"
+    ],
+    "socialLinks": {
+      "linkedin": [
+        "https://linkedin.com/company/bufferapp"
+      ],
+      "twitter": [
+        "https://x.com/buffer"
+      ],
+      "instagram": [
+        "https://instagram.com/buffer"
+      ]
+    },
+    "technologies": [
+      "Cloudflare",
+      "Next.js",
+      "Google Tag Manager",
+      "CookieYes",
+      "WordPress"
+    ],
+    "emailProvider": "Google Workspace",
+    "pagesCrawled": 3
+  }
+]
