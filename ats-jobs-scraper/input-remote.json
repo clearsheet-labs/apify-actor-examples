@@ -1,0 +1,11 @@
+{
+  "boardUrls": [
+    "greenhouse:stripe",
+    "ashby:linear",
+    "lever:palantir",
+    "recruitee:bunq"
+  ],
+  "remoteOnly": true,
+  "includeDescription": false,
+  "maxJobsPerBoard": 2
+}

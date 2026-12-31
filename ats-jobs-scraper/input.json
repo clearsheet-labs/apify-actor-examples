@@ -1,0 +1,15 @@
+{
+  "boardUrls": [
+    "https://job-boards.greenhouse.io/stripe",
+    "https://jobs.ashbyhq.com/linear",
+    "https://jobs.lever.co/palantir"
+  ],
+  "keywords": [
+    "engineer"
+  ],
+  "remoteOnly": false,
+  "includeDescription": true,
+  "maxJobsPerBoard": 3,
+  "deduplicateJobs": true,
+  "keywordMatchIn": "title"
+}
