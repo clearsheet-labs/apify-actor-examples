@@ -1,0 +1,10 @@
+{
+  "imageUrls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Fronalpstock_big.jpg/1280px-Fronalpstock_big.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/4/47/PNG_transparency_demonstration_1.png"
+  ],
+  "outputFormat": "jpeg",
+  "preset": "ecommerce-square",
+  "quality": 85,
+  "background": "#ffffff"
+}

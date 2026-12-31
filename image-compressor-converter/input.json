@@ -1,0 +1,13 @@
+{
+  "imageUrls": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Fronalpstock_big.jpg/1280px-Fronalpstock_big.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Collage_of_Nine_Dogs.jpg/1280px-Collage_of_Nine_Dogs.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/4/47/PNG_transparency_demonstration_1.png",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg/1280px-%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/%22Zerynthia_polyxena%22.jpg/1280px-%22Zerynthia_polyxena%22.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/%22Wind_Mountain%22_Columbia_R_-_NARA_-_102278851_%28page_1%29.png/1280px-%22Wind_Mountain%22_Columbia_R_-_NARA_-_102278851_%28page_1%29.png"
+  ],
+  "outputFormat": "webp",
+  "targetMaxKB": 100,
+  "preset": "none"
+}
