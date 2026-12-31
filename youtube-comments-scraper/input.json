@@ -1,0 +1,9 @@
+{
+  "videoUrls": [
+    "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+  ],
+  "maxCommentsPerVideo": 10,
+  "sortBy": "top",
+  "includeReplies": true,
+  "maxRepliesPerComment": 3
+}

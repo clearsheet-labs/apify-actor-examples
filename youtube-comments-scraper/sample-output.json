@@ -1,0 +1,86 @@
+[
+  {
+    "commentId": "comment-1",
+    "parentCommentId": null,
+    "isReply": false,
+    "videoId": "dQw4w9WgXcQ",
+    "author": "@user-1",
+    "text": "I Rick rolled my entire French class because we had to study a city in France and make a quiz about it as well as a presentation, I decided to make a Kahoot quiz because it’s very easy. I put a link in to this saying it’s the kahoot link. The teacher needless to say got very very mad. As well as my classmates asking who rick rolls in 2019",
+    "likeCount": 113000,
+    "replyCount": 808,
+    "publishedTimeText": "7 years ago (edited)",
+    "isCreatorHearted": false
+  },
+  {
+    "commentId": "comment-2",
+    "parentCommentId": null,
+    "isReply": false,
+    "videoId": "dQw4w9WgXcQ",
+    "author": "@user-2",
+    "text": "My algebra teacher said that this was a link to the test answers",
+    "likeCount": 79000,
+    "replyCount": 814,
+    "publishedTimeText": "7 years ago",
+    "isCreatorHearted": false
+  },
+  {
+    "commentId": "comment-3",
+    "parentCommentId": "comment-2",
+    "isReply": true,
+    "videoId": "dQw4w9WgXcQ",
+    "author": "@user-5",
+    "text": "Nice troll 👌",
+    "likeCount": 3300,
+    "replyCount": 0,
+    "publishedTimeText": "7 years ago",
+    "isCreatorHearted": false
+  },
+  {
+    "commentId": "comment-4",
+    "parentCommentId": "comment-2",
+    "isReply": true,
+    "videoId": "dQw4w9WgXcQ",
+    "author": "@user-6",
+    "text": "Nice 👌",
+    "likeCount": 2500,
+    "replyCount": 0,
+    "publishedTimeText": "7 years ago",
+    "isCreatorHearted": false
+  },
+  {
+    "commentId": "comment-5",
+    "parentCommentId": "comment-2",
+    "isReply": true,
+    "videoId": "dQw4w9WgXcQ",
+    "author": "@user-7",
+    "text": "Nice 👌",
+    "likeCount": 2400,
+    "replyCount": 0,
+    "publishedTimeText": "7 years ago",
+    "isCreatorHearted": false
+  },
+  {
+    "commentId": "comment-6",
+    "parentCommentId": null,
+    "isReply": false,
+    "videoId": "dQw4w9WgXcQ",
+    "author": "@user-4",
+    "text": "Ok let’s be honest here\nRick rolling is the one meme that will never die",
+    "likeCount": 434000,
+    "replyCount": 877,
+    "publishedTimeText": "7 years ago (edited)",
+    "isCreatorHearted": false
+  },
+  {
+    "commentId": "comment-7",
+    "parentCommentId": "comment-6",
+    "isReply": true,
+    "videoId": "dQw4w9WgXcQ",
+    "author": "@user-3",
+    "text": "Ok, so this boy in my class rickrolled every kid in my class in oNE DAY. ONE FREAKING DAY. He posted the link on Google Classroom and then the whole room filled with the song, and my teacher did nothing. Lol",
+    "likeCount": 9800,
+    "replyCount": 0,
+    "publishedTimeText": "7 years ago",
+    "isCreatorHearted": false
+  }
+]
